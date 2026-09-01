@@ -1,0 +1,20 @@
+{
+  "name": "Ossan Studio",
+  "short_name": "Ossan Studio",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f5eddc",
+  "theme_color": "#123f3a",
+  "icons": [
+    {
+      "src": "/assets/apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    },
+    {
+      "src": "/assets/ossan-yokai-icon.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

@@ -1,6 +1,6 @@
-# Ossan Studio
+# Ossan Studios
 
-The landing page for [ossanstudio.com](https://ossanstudio.com), hosted on Railway.
+The studio portfolio for [ossanstudio.com](https://ossanstudio.com), hosted on Railway.
 
 ## Local preview
 
@@ -18,4 +18,4 @@ Railway is the sole production host. The connected Railway service deploys pushe
 
 ## Assets
 
-The landing page uses original Ossan Yokai artwork and an in-development game capture. Do not add licensed Asset Store source files to this public repository.
+The portfolio uses the studio’s original red seal, generated concept illustrations for the games and workshop hero, and marketing artwork from Ownless and Glowing GDD. Publish a screenshot only after the studio has reviewed and approved that specific capture. Keep licensed Asset Store source files outside this public repository.
